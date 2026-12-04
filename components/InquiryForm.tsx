@@ -23,7 +23,7 @@ interface Errors {
 }
 
 const WHATSAPP_BASE =
-  "https://api.whatsapp.com/send?phone=971566912999&text=Hi!%20I%20am%20interested%20in%20the%20";
+  "https://api.whatsapp.com/send?phone=971565057371&text=Hi!%20I%20am%20interested%20in%20the%20";
 
 export default function InquiryForm({ yachtName, yachtSlug }: Props) {
   const router = useRouter();
