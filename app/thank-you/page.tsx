@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const WHATSAPP_URL =
-  "https://api.whatsapp.com/send?phone=971566912999&text=Hi!%20I%20would%20like%20to%20speak%20with%20a%20yacht%20broker.";
+  "https://api.whatsapp.com/send?phone=971565057371&text=Hi!%20I%20would%20like%20to%20speak%20with%20a%20yacht%20broker.";
 
 export default function ThankYouPage() {
   return (
