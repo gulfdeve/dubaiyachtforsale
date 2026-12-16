@@ -92,8 +92,8 @@
     "priceUSD": 0,
     "location": "Dubai Harbour Marina",
     "status": "For Sale",
-    "isFeatured": true,
-    "hidden": false,
+    "isFeatured": false,
+    "hidden": true,
     "description": "Step aboard the 56ft Lagoona, an exceptionally well-maintained Majesty motor yacht that delivers the feel of a brand-new vessel. With contemporary interiors, full air-conditioning, and ample social space across two decks, Lagoona accommodates up to 28 guests in comfort. Three guest cabins — including a master suite, double cabin, and twin cabin — each with en-suite facilities, make her equally suited to day cruising or extended stays on the Arabian Gulf.",
     "features": [
       "3 Cabins with En-Suite Bathrooms",
